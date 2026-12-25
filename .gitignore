@@ -1,0 +1,81 @@
+# ==========================================
+# Linux / Ubuntu System Files
+# ==========================================
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==========================================
+# Neovim / Vim & Editor Caches
+# ==========================================
+# Swap, backup, and undo files
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+.netrwhist
+*~
+tags
+.nvimlog
+
+# Python/Lua remote plugin caches if using Neovim plugins
+__pycache__/
+.pytest_cache/
+
+# ==========================================
+# Node.js & Dependency Managers
+# ==========================================
+node_modules/
+jspm_packages/
+.pnpm-store/
+.yarn/
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+
+# ==========================================
+# Live Server & Local Development
+# ==========================================
+# Excludes live-server configuration if generated locally
+.live-server.json
+.live-server-watch.json
+
+# ==========================================
+# Build Outputs & Bundlers (For React/TypeScript)
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.turbo/
+
+# TypeScript specific compiler caches
+*.tsbuildinfo
+
+# ==========================================
+# Environment Variables & Sensitive Data
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# ==========================================
+# Logs and Diagnostics
+# ==========================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
