@@ -1,0 +1,17 @@
+:root {
+	--font-sans: "Inter", sans-serif;
+	--font-mono: "JetBrains Mono", monospace;
+}
+
+@supports (font-variation-settings: normal) {
+	:root {
+		--font-sans: InterVariable, sans-serif;
+	}
+}
+body {
+	font-family: var(--font-sans);
+	font-size: 1rem;
+	line-height: 1.5;
+	background-color: #101828;
+	color: aliceblue;
+}
