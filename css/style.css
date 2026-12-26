@@ -32,6 +32,10 @@ li a {
 	text-decoration-line: none;
 	transition: color 0.15s ease;
 }
+p {
+	width: 672px;
+	max-width: 100%;
+}
 img {
 	max-width: 100%;
 	height: auto;
