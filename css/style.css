@@ -1,6 +1,7 @@
 :root {
 	--font-sans: "Inter", sans-serif;
 	--font-mono: "JetBrains Mono", monospace;
+	margin: 40px;
 }
 
 @supports (font-variation-settings: normal) {
