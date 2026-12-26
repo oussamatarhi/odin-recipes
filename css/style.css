@@ -23,7 +23,8 @@ ul {
 	margin: 0;
 	padding: 0;
 }
-ul.disc {
+ul.disc,
+ol {
 	padding-inline-start: 17px;
 }
 ul.nav li {
