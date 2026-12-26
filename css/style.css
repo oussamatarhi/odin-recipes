@@ -51,7 +51,7 @@ figcaption a {
 		text-decoration-color 0.15s ease;
 }
 a:visited {
-	color: green;
+	color: #f7a666;
 }
 li a:hover {
 	color: sandybrown;
