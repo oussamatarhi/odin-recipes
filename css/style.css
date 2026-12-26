@@ -15,3 +15,31 @@ body {
 	background-color: #101828;
 	color: aliceblue;
 }
+a {
+	color: greenyellow;
+}
+img {
+	max-width: 100%;
+	height: auto;
+}
+figcaption {
+	font-size: 0.875rem; /* ~14px when root is 16px */
+	line-height: 1.4;
+	color: #a1a1aa;
+}
+figcaption a {
+	color: #93c5fd; /* Soft sky blue that won't vibrate on dark surfaces */
+	text-decoration: underline;
+	text-decoration-color: rgba(147, 197, 253, 0.4); /* Softens the underline */
+	text-underline-offset: 2px;
+	transition:
+		color 0.15s ease,
+		text-decoration-color 0.15s ease;
+}
+a:visited {
+	color: green;
+}
+figcaption a:hover {
+	color: #dbeafe;
+	text-decoration-color: currentColor;
+}
