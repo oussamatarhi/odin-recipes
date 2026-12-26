@@ -27,6 +27,10 @@ li {
 a {
 	color: greenyellow;
 }
+li a {
+	text-decoration-line: none;
+	transition: color 0.15s ease;
+}
 img {
 	max-width: 100%;
 	height: auto;
