@@ -53,6 +53,10 @@ figcaption a {
 a:visited {
 	color: green;
 }
+li a:hover {
+	color: sandybrown;
+	text-decoration-line: underline;
+}
 figcaption a:hover {
 	color: #dbeafe;
 	text-decoration-color: currentColor;
