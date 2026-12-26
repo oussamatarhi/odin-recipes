@@ -22,7 +22,9 @@ ul {
 	margin: 0;
 	padding: 0;
 }
-li {
+ul.disc {
+	padding-inline-start: 17px;
+}
 ul.nav li {
 	list-style-type: none;
 	padding: 6px 0;
