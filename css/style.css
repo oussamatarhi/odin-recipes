@@ -2,6 +2,7 @@
 	--font-sans: "Inter", sans-serif;
 	--font-mono: "JetBrains Mono", monospace;
 	margin: 40px;
+	scroll-behavior: smooth;
 }
 
 @supports (font-variation-settings: normal) {
